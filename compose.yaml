@@ -1,0 +1,65 @@
+# Local development stack. See docs/deployment.md for production.
+x-api: &api
+  build:
+    context: .
+    dockerfile: apps/api/Dockerfile
+  env_file:
+    - path: .env
+      required: false
+  environment: &api-environment
+    ENVIRONMENT: development
+    DATABASE_URL: postgresql://app:app@db:5432/app
+    ADMIN_API_KEY: ${ADMIN_API_KEY:-local-operator-key}
+    WEB_BASE_URL: http://localhost:3000
+    RATE_LIMIT_PER_MINUTE: "300"
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: app
+      POSTGRES_DB: app
+    volumes: ["db:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U app"]
+      interval: 3s
+      retries: 20
+
+  setup:
+    <<: *api
+    command: sh -c "alembic upgrade head && python -m app.seed"
+    depends_on:
+      db: { condition: service_healthy }
+
+  api:
+    <<: *api
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      setup: { condition: service_completed_successfully }
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/v1/health')"]
+      interval: 5s
+      retries: 12
+
+  worker:
+    <<: *api
+    command: python -m app.worker
+    depends_on:
+      setup: { condition: service_completed_successfully }
+
+  web:
+    build:
+      context: apps/web
+      args:
+        NEXT_PUBLIC_SUPABASE_URL: ${NEXT_PUBLIC_SUPABASE_URL:-}
+        NEXT_PUBLIC_SUPABASE_ANON_KEY: ${NEXT_PUBLIC_SUPABASE_ANON_KEY:-}
+    environment:
+      API_URL: http://api:8000
+      ALLOW_INSECURE_COOKIES: "true"
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on:
+      api: { condition: service_healthy }
+
+volumes:
+  db:

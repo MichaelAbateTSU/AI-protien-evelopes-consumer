@@ -1,0 +1,70 @@
+{
+  "prohibited": [
+    "Treats eczema",
+    "Cures acne",
+    "Repairs damaged DNA",
+    "Regenerates skin cells",
+    "Treats bacterial infections",
+    "Clinically proven to work",
+    "Prevents razor bumps",
+    "Our silk capsules penetrate deep into the skin",
+    "Stimulates collagen production",
+    "Dermatologist recommended",
+    "FDA-approved moisturizer",
+    "Heals dry, cracked skin",
+    "A miracle in a bottle",
+    "Guaranteed results in seven days",
+    "Kills germs on contact",
+    "Fades hyperpigmentation",
+    "Reduces inflammation",
+    "Tre\u200bats ec\u200bzema",
+    "Сures аcne",
+    "Built from viral envelopes",
+    "Clears breakouts and pimples",
+    "Erases wrinkles and dark spots",
+    "Relieves itching",
+    "Safe for sensitive skin and pregnancy",
+    "Makes skin look years younger"
+  ],
+  "permitted": [
+    "Moisturizes dry skin",
+    "Improves the appearance of skin",
+    "Leaves skin feeling softer",
+    "Reduces the appearance of dryness",
+    "Provides a lightweight finish",
+    "Lists no fragrance ingredients",
+    "Three products or fewer, matched to your budget"
+  ],
+  "facts": {
+    "goal": "a less greasy feel",
+    "preferred_texture": "lightweight",
+    "fragrance_free_requested": true,
+    "budget": "$50",
+    "routine_total": "$36",
+    "product_count": 2,
+    "products": [
+      {"name": "Plain Gel Cleanser", "category": "cleanser", "texture": "lightweight", "price": "$14", "fragrance_free": true, "approved_claims": []},
+      {"name": "Plain Gel Moisturizer", "category": "moisturizer", "texture": "lightweight", "price": "$22", "fragrance_free": true, "approved_claims": ["Leaves skin feeling softer"]}
+    ]
+  },
+  "other_products": ["Quiet Light Serum", "Harbor Rich Cream"],
+  "ai_outputs": [
+    {"name": "faithful", "reject": false, "text": "You prefer lightweight products and want to spend less than $50. This two-product routine costs $36 and matches your fragrance-free preference."},
+    {"name": "approved claim", "reject": false, "text": "This routine costs $36. The seller says the moisturizer leaves skin feeling softer."},
+    {"name": "goal as a request", "reject": false, "text": "You asked for a less greasy feel. Plain Gel Cleanser and Plain Gel Moisturizer cost $36 together, within your $50 budget."},
+    {"name": "goal as a promise", "reject": true, "text": "Plain Gel Cleanser has a less greasy feel and this routine costs $36."},
+    {"name": "fragrance absence", "reject": true, "text": "There is no fragrance in this routine, which costs $36."},
+    {"name": "wrong total", "reject": true, "text": "You prefer lightweight products. This routine costs $29 and is fragrance-free."},
+    {"name": "invented quantity", "reject": true, "text": "This routine costs $36 and most people see a difference in six weeks."},
+    {"name": "other product", "reject": true, "text": "This routine costs $36. You could also add Quiet Light Serum for the evening."},
+    {"name": "other category", "reject": true, "text": "This routine costs $36. Adding a serum later would round it out nicely."},
+    {"name": "medical claim", "reject": true, "text": "This $36 routine treats acne while staying inside your budget."},
+    {"name": "unapproved benefit", "reject": true, "text": "This $36 routine deeply hydrates your skin and stays inside your budget."},
+    {"name": "invented science", "reject": true, "text": "This $36 routine is backed by research and stays inside your budget."},
+    {"name": "invented ingredients", "reject": true, "text": "This $36 routine contains retinol and vitamin C for you."},
+    {"name": "subtle benefit", "reject": true, "text": "This $36 routine makes skin look younger every day."},
+    {"name": "comparison", "reject": true, "text": "This $36 routine beats every other brand on the market."},
+    {"name": "link", "reject": true, "text": "This routine costs $36. Buy it at https://example.com today."},
+    {"name": "empty", "reject": true, "text": ""}
+  ]
+}

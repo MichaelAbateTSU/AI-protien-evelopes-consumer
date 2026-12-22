@@ -1,0 +1,54 @@
+slug,inci_name,groups,aliases
+water,Aqua,,water|purified water
+glycerin,Glycerin,,glycerol
+sodium-hyaluronate,Sodium Hyaluronate,,hyaluronic acid salt
+hyaluronic-acid,Hyaluronic Acid,,
+niacinamide,Niacinamide,,vitamin b3|nicotinamide
+panthenol,Panthenol,,provitamin b5
+squalane,Squalane,,
+ceramide-np,Ceramide NP,,ceramide 3
+allantoin,Allantoin,,
+aloe-leaf-juice,Aloe Barbadensis Leaf Juice,,aloe vera
+shea-butter,Butyrospermum Parkii Butter,nut,shea butter
+jojoba-oil,Simmondsia Chinensis Seed Oil,,jojoba oil
+sunflower-oil,Helianthus Annuus Seed Oil,,sunflower oil
+almond-oil,Prunus Amygdalus Dulcis Oil,nut,sweet almond oil
+coconut-oil,Cocos Nucifera Oil,coconut,coconut oil
+cocamidopropyl-betaine,Cocamidopropyl Betaine,coconut,capb
+decyl-glucoside,Decyl Glucoside,coconut,
+sodium-cocoyl-isethionate,Sodium Cocoyl Isethionate,coconut,sci
+caprylic-capric-triglyceride,Caprylic/Capric Triglyceride,coconut,mct|fractionated coconut oil
+stearic-acid,Stearic Acid,,
+cetearyl-alcohol,Cetearyl Alcohol,,
+glyceryl-stearate,Glyceryl Stearate,,
+dimethicone,Dimethicone,silicone,
+cyclopentasiloxane,Cyclopentasiloxane,silicone,d5
+silica,Silica,,
+kaolin,Kaolin,,white clay
+zinc-pca,Zinc PCA,,
+ascorbyl-glucoside,Ascorbyl Glucoside,,vitamin c derivative
+tocopherol,Tocopherol,,vitamin e
+green-tea-extract,Camellia Sinensis Leaf Extract,,green tea
+colloidal-oatmeal,Avena Sativa Kernel Flour,,colloidal oatmeal|oat
+hydrolyzed-silk,Hydrolyzed Silk,silk|animal_derived,silk protein
+silk-fibroin,Fibroin,silk|animal_derived,silk fibroin
+hydrolyzed-soy-protein,Hydrolyzed Soy Protein,soy,soy protein
+hydrolyzed-pea-protein,Hydrolyzed Pea Protein,,pea protein
+hydrolyzed-wheat-protein,Hydrolyzed Wheat Protein,wheat,wheat protein
+hydrolyzed-collagen,Hydrolyzed Collagen,animal_derived,collagen
+marine-collagen,Hydrolyzed Fish Collagen,fish|animal_derived,marine collagen
+whey-protein,Whey Protein,milk|animal_derived,whey
+gelatin,Gelatin,animal_derived,
+lecithin,Lecithin,soy,soy lecithin
+beeswax,Cera Alba,animal_derived,beeswax
+lanolin,Lanolin,animal_derived,wool wax
+alcohol-denat,Alcohol Denat.,drying_alcohol,denatured alcohol|sd alcohol
+fragrance,Parfum,fragrance,fragrance|perfume
+lavender-oil,Lavandula Angustifolia Oil,essential_oil|fragrance,lavender oil
+peppermint-oil,Mentha Piperita Oil,essential_oil|fragrance,peppermint oil
+tea-tree-oil,Melaleuca Alternifolia Leaf Oil,essential_oil|fragrance,tea tree oil
+xanthan-gum,Xanthan Gum,,
+carbomer,Carbomer,,
+citric-acid,Citric Acid,,
+phenoxyethanol,Phenoxyethanol,,
+ethylhexylglycerin,Ethylhexylglycerin,,
